@@ -1,0 +1,13 @@
+# Dependencies and build
+detec-site/node_modules
+detec-site/dist
+detec-site/dist-ssr
+
+# Env and local
+detec-site/.env
+*.local
+
+# Editor and OS
+.cursor
+.DS_Store
+*.log
